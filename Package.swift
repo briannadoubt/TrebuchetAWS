@@ -27,6 +27,7 @@ let package = Package(
             dependencies: [
                 .product(name: "Trebuchet", package: "Trebuchet"),
                 .product(name: "TrebuchetCloud", package: "Trebuchet"),
+                .product(name: "TrebuchetObservability", package: "Trebuchet"),
                 .product(name: "Crypto", package: "swift-crypto"),
                 .product(name: "SotoDynamoDB", package: "soto"),
                 .product(name: "SotoServiceDiscovery", package: "soto"),
